@@ -6,14 +6,22 @@ A FactorCertificate records n = cofactor * prod(p_i^e_i).  Verification checks:
   1. e_i > 0,
   2. exact multiplication back to n,
   3. every p_i is proved prime by one of:
-       - deterministic Miller-Rabin for n < 3.3e24 (first 12 prime bases),
+       - deterministic Miller-Rabin for n < 3317044064679887385961981
+         using the first 13 prime bases (2,...,41),
        - a Lucas certificate: a^(p-1)=1 mod p and a^((p-1)/q)!=1 mod p for every
          prime q | p-1, with the full factorisation of p-1 recursively certified.
 Probable-prime tests are NEVER accepted as proofs; unproved nodes are reported.
 """
 import json, math, random, urllib.request, urllib.parse
 
-MR_BASES = [2,3,5,7,11,13,17,19,23,29,31,37]
+# Deterministic Miller-Rabin sets and their published bounds:
+#   first 12 prime bases (2..37):  n < 318665857834031151167461
+#   first 13 prime bases (2..41):  n < 3317044064679887385961981
+# We use the 13-base set, which covers the largest leaf in the M1 certificate
+# chain (~1.56e24) with a rigorous bound.
+MR_BASES_12 = [2,3,5,7,11,13,17,19,23,29,31,37]
+MR_BOUND_12 = 318665857834031151167461
+MR_BASES = MR_BASES_12 + [41]
 MR_BOUND = 3317044064679887385961981
 
 def _mr(n, bases):
@@ -32,7 +40,7 @@ def _mr(n, bases):
     return True
 
 def mr_certified(n):
-    """Deterministic primality for n < 3.3e24."""
+    """Deterministic primality for n < 3317044064679887385961981 (first 13 prime bases)."""
     return n < MR_BOUND and _mr(n, MR_BASES)
 
 def factordb(n):

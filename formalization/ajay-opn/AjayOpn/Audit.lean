@@ -1,3 +1,4 @@
+import AjayOpn.F1Branch
 import AjayOpn.Branch
 import AjayOpn.Euler
 import AjayOpn.OPN
@@ -28,3 +29,4 @@ open AjayOpn
 #print axioms geom_sum_dvd_pow_sub_one
 #print axioms dvd_pow_sub_one_of_dvd_geom
 #print axioms pow_modEq_one_of_dvd_geom
+#print axioms f1_branch_lemma

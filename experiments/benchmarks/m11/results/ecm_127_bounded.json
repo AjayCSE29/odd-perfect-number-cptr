@@ -1,0 +1,118 @@
+{
+ "config": {
+  "20": [
+   100000,
+   50,
+   200
+  ],
+  "25": [
+   100000,
+   50,
+   200
+  ],
+  "30": [
+   1000000,
+   50,
+   200
+  ],
+  "35": [
+   1000000,
+   50,
+   200
+  ]
+ },
+ "targets": {
+  "20": {
+   "p_digits": 20,
+   "N_digits": 127,
+   "b1": 100000,
+   "cpu": {
+    "found": true,
+    "curves": 15,
+    "wall_s": 1.893,
+    "timed_out": false
+   },
+   "gpu": {
+    "found": true,
+    "nominal_curves": 200,
+    "wall_s": 13.354,
+    "timed_out": false,
+    "log_progress": [
+     "200",
+     "11694"
+    ]
+   }
+  },
+  "25": {
+   "p_digits": 25,
+   "N_digits": 127,
+   "b1": 100000,
+   "cpu": {
+    "found": true,
+    "curves": 38,
+    "wall_s": 4.702,
+    "timed_out": false
+   },
+   "gpu": {
+    "found": false,
+    "nominal_curves": 200,
+    "wall_s": 13.33,
+    "timed_out": false,
+    "log_progress": [
+     "200",
+     "11670"
+    ]
+   }
+  },
+  "30": {
+   "p_digits": 30,
+   "N_digits": 127,
+   "b1": 1000000,
+   "cpu": {
+    "found": true,
+    "curves": 14,
+    "wall_s": 14.716,
+    "timed_out": false
+   },
+   "gpu": {
+    "found": false,
+    "nominal_curves": 200,
+    "wall_s": 120.193,
+    "timed_out": true,
+    "log_progress": null
+   }
+  },
+  "35": {
+   "p_digits": 35,
+   "N_digits": 127,
+   "b1": 1000000,
+   "cpu": {
+    "found": false,
+    "curves": 50,
+    "wall_s": 52.409,
+    "timed_out": false
+   },
+   "gpu": {
+    "found": false,
+    "nominal_curves": 200,
+    "wall_s": 120.192,
+    "timed_out": true,
+    "log_progress": null
+   }
+  }
+ },
+ "throughput_cpu_28": {
+  "b1": 1000000,
+  "wall_s": 10.564,
+  "curves": 280,
+  "curves_per_s": 26.51,
+  "found": 0
+ },
+ "throughput_gpu": {
+  "found": false,
+  "nominal_curves": 280,
+  "wall_s": 120.193,
+  "timed_out": true,
+  "log_progress": null
+ }
+}

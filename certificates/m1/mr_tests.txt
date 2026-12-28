@@ -1,0 +1,14 @@
+SPSP n=2047 (first 1 bases): 12-base MR=False 13-base MR=False mr_certified=False
+SPSP n=1373653 (first 2 bases): 12-base MR=False 13-base MR=False mr_certified=False
+SPSP n=25326001 (first 3 bases): 12-base MR=False 13-base MR=False mr_certified=False
+SPSP n=3215031751 (first 4 bases): 12-base MR=False 13-base MR=False mr_certified=False
+SPSP n=2152302898747 (first 5 bases): 12-base MR=False 13-base MR=False mr_certified=False
+SPSP n=3474749660383 (first 6 bases): 12-base MR=False 13-base MR=False mr_certified=False
+SPSP n=341550071728321 (first 7 bases): 12-base MR=False 13-base MR=False mr_certified=False
+SPSP n=3825123056546413051 (first 9 bases): 12-base MR=False 13-base MR=False mr_certified=False
+SPSP n=318665857834031151167461 (first 12 bases): 12-base MR=True 13-base MR=False mr_certified=False
+12-base bound 318665857834031151167461: 12-MR=True 13-MR=False mr_certified=False
+13-base bound 3317044064679887385961981: 13-MR=True mr_certified=False (must be False: bound is strict)
+known primes certified OK
+known composites rejected OK
+RESULT PASS
