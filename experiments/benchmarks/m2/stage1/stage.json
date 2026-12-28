@@ -1,0 +1,155 @@
+{
+ "completed": 2772,
+ "core_s": 2959.7,
+ "found": [],
+ "per_worker": {
+  "9": {
+   "curves": 99,
+   "core_s": 105.427,
+   "found": []
+  },
+  "7": {
+   "curves": 99,
+   "core_s": 105.456,
+   "found": []
+  },
+  "4": {
+   "curves": 99,
+   "core_s": 105.5,
+   "found": []
+  },
+  "3": {
+   "curves": 99,
+   "core_s": 105.559,
+   "found": []
+  },
+  "14": {
+   "curves": 99,
+   "core_s": 105.567,
+   "found": []
+  },
+  "16": {
+   "curves": 99,
+   "core_s": 105.579,
+   "found": []
+  },
+  "6": {
+   "curves": 99,
+   "core_s": 105.616,
+   "found": []
+  },
+  "12": {
+   "curves": 99,
+   "core_s": 105.613,
+   "found": []
+  },
+  "8": {
+   "curves": 99,
+   "core_s": 105.636,
+   "found": []
+  },
+  "27": {
+   "curves": 99,
+   "core_s": 105.599,
+   "found": []
+  },
+  "17": {
+   "curves": 99,
+   "core_s": 105.648,
+   "found": []
+  },
+  "22": {
+   "curves": 99,
+   "core_s": 105.615,
+   "found": []
+  },
+  "25": {
+   "curves": 99,
+   "core_s": 105.642,
+   "found": []
+  },
+  "23": {
+   "curves": 99,
+   "core_s": 105.654,
+   "found": []
+  },
+  "0": {
+   "curves": 99,
+   "core_s": 105.73,
+   "found": []
+  },
+  "15": {
+   "curves": 99,
+   "core_s": 105.725,
+   "found": []
+  },
+  "2": {
+   "curves": 99,
+   "core_s": 105.744,
+   "found": []
+  },
+  "11": {
+   "curves": 99,
+   "core_s": 105.753,
+   "found": []
+  },
+  "5": {
+   "curves": 99,
+   "core_s": 105.777,
+   "found": []
+  },
+  "21": {
+   "curves": 99,
+   "core_s": 105.732,
+   "found": []
+  },
+  "26": {
+   "curves": 99,
+   "core_s": 105.745,
+   "found": []
+  },
+  "24": {
+   "curves": 99,
+   "core_s": 105.763,
+   "found": []
+  },
+  "18": {
+   "curves": 99,
+   "core_s": 105.764,
+   "found": []
+  },
+  "1": {
+   "curves": 99,
+   "core_s": 105.845,
+   "found": []
+  },
+  "20": {
+   "curves": 99,
+   "core_s": 105.942,
+   "found": []
+  },
+  "19": {
+   "curves": 99,
+   "core_s": 105.954,
+   "found": []
+  },
+  "13": {
+   "curves": 99,
+   "core_s": 106.031,
+   "found": []
+  },
+  "10": {
+   "curves": 99,
+   "core_s": 106.118,
+   "found": []
+  }
+ },
+ "stage": "stage1",
+ "B1": 1000000,
+ "B2": 100000000,
+ "base_sigma": 10000000,
+ "curves_per_worker": 99,
+ "curves_requested": 2772,
+ "wall_s": 106.136,
+ "utc": "2026-12-27T18:55:51Z"
+}
