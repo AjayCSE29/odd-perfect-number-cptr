@@ -1,3 +1,4 @@
+import AjayOpn.Endgame
 import AjayOpn.F1Branch
 import AjayOpn.Branch
 import AjayOpn.Euler
@@ -31,3 +32,5 @@ open AjayOpn
 #print axioms pow_modEq_one_of_dvd_geom
 #print axioms f1_branch_lemma
 #print axioms f1_branch_lemma_odd
+#print axioms endgame_abundancy_lt_two
+#print axioms endgame_product_gt_10_1735

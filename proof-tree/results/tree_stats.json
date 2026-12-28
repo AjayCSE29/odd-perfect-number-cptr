@@ -1,0 +1,29 @@
+{
+ "rows": 78001,
+ "resolved_certified": 1,
+ "partial_certified": 1,
+ "classification_counts": {
+  "probable_complete": 518,
+  "unresolved": 3546,
+  "partial": 70964,
+  "unknown": 2971,
+  "certified_complete": 1,
+  "partial_certified": 1
+ },
+ "unresolved_residual_rows": 76820,
+ "unresolved_roadblocks": 302,
+ "roadblocks_matched": 303,
+ "residual_digit_median": 532.0,
+ "residual_digit_max": 1147,
+ "all_q1_prime": true,
+ "proof_tree_complete": false,
+ "completeness_tests": {
+  "t570_missing": 0,
+  "t600_missing": 0,
+  "t800_missing": 0,
+  "t1000_missing": 0,
+  "t1200_missing": 11,
+  "t1600_missing": 26,
+  "mwrb_not_in_t2300": 1326
+ }
+}
