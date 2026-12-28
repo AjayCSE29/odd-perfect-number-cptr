@@ -1,3 +1,4 @@
+import AjayOpn
 import AjayOpn.Endgame
 import AjayOpn.F1Branch
 import AjayOpn.Branch
@@ -34,3 +35,11 @@ open AjayOpn
 #print axioms f1_branch_lemma_odd
 #print axioms endgame_abundancy_lt_two
 #print axioms endgame_product_gt_10_1735
+#print axioms f1_product
+#print axioms f1_c_dvd_Phi
+#print axioms f1_P55_sq_not_dvd_c
+#print axioms f1_order_P55
+#print axioms f1_order_F48
+#print axioms F1BranchCertificate.sound
+#print axioms endgameCertificate
+#print axioms TreeCertificate.AllJustified

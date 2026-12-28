@@ -1,0 +1,20 @@
+artifact,source,retrieval_date,sha256,availability,relevance,blocks_exact_reconstruction
+t2300.txt,https://www.lirmm.fr/~ochem/opn/t2300.txt,2026-12-28,fc2c8f626182847e36b3093197a9cc9959f0f968d342b86e8aedc59fa6a55b47,available,"target frontier; 78,001 first-occurrence composites",partial
+mwrb2200.txt,https://www.lirmm.fr/~ochem/opn/mwrb2200.txt,2026-12-28,63b990631e7a4c6046ccb0e26cf12f696df2f74ee15709908f87c1ae3b929438,available,published roadblock weights (stale),partial
+540.log,https://www.lirmm.fr/~ochem/opn/540.log,2026-12-28,5588dda730c3dd991f7016e2ecaff212fe212d3640fcbbe1e120493dfaf6de67,available,"proof-tree trace for target 540, not 2300",no
+efficiency.txt,https://www.lirmm.fr/~ochem/opn/efficiency.txt,2026-12-28,cf596bc5d8c840984c2006496172eabde7e8e6723c1fd88a47f895517d91998f,available,Maple end-game script (10^1735 class),no
+bound_on_m.txt,https://www.lirmm.fr/~ochem/opn/bound_on_m.txt,2026-12-28,47cc96e40eaf577916fcc11211d9e58ce58b0c01abac27237ac12181c28c48a7,available,unpublished m>10^1000 bound input,partial
+abundant.txt,https://www.lirmm.fr/~ochem/opn/abundant.txt,2026-12-28,7df0219a627ff1cfbed5b82d0a4bda0ae4abc8bbc68c172b845debfaf7e85f35,available,abundancy data,partial
+E_q_k.c,https://www.lirmm.fr/~ochem/opn/E_q_k.c,2026-12-28,0213670acf920c9db725f76ce4f458ead2543ded092ab14d8b80fde5ea7eb898,available,helper C source,partial
+opn24.py,https://www.lirmm.fr/~ochem/opn/opn24.py,2026-12-28,ccd5029b49c7ce14cf1cd35cc91dc600d0670bb494d65ea403b57404a2bfb618,available,24-state TM halting iff OPN exists; not proof tree,no
+OddPerfect24.lean,https://www.lirmm.fr/~ochem/opn/OddPerfect24.lean,2026-12-28,c37bc5f90436a93d9b32bf775f5d2a0efbf02eaea134f3fea262cebdef955f45,available,"Lean TM equivalence, not proof tree",no
+l.pf,https://www.lirmm.fr/~ochem/opn/l.pf,2026-12-28,,"missing (404, not archived)",modern tool input,yes
+emin,https://www.lirmm.fr/~ochem/opn/emin,2026-12-28,,"missing (404, not archived)",modern tool input,yes
+modern proof-tree implementation,no public source found,2026-12-28,,missing,exact modern methodology,yes
+complete 10^2300 computation log,no public source found,2026-12-28,,missing,target proof tree,yes
+parent-branch information,not in t2300/540.log schema,2026-12-28,,missing,branch tree reconstruction,yes
+current roadblock closure records,not published (weights stale),2026-12-28,,missing,roadblock circumvention,yes
+rb1000.txt,https://www.lirmm.fr/~ochem/opn/rb1000.txt,2026-12-28,,missing (404),older roadblock list,no
+modern t1200/t1600/t2300 documentation,Ochem page one paragraph,2026-12-28,,partial,dataset relationship,partial
+Rao pfn source,https://www.arthy.org/opn/,2026-12-28,4edf0b5916fab8a7406f6aace6e3bc488bac6b972652234c97c8a52c111cf65a,available (historical),10^1500 baseline only,no
+PARI/GP ECPP certificate checker in Mathlib,"Mathlib has Lucas, no ECPP",2026-12-28,,missing,full Lean p/F48/C79 certification,partial

@@ -1,0 +1,176 @@
+{
+ "retrieved_utc": "2026-12-28",
+ "items": [
+  {
+   "name": "t2300.txt",
+   "source": "https://www.lirmm.fr/~ochem/opn/t2300.txt",
+   "retrieved_utc": "2026-12-28",
+   "sha256": "fc2c8f626182847e36b3093197a9cc9959f0f968d342b86e8aedc59fa6a55b47",
+   "availability": "available",
+   "relevance": "target frontier; 78,001 first-occurrence composites",
+   "blocks_exact_reconstruction": "partial"
+  },
+  {
+   "name": "mwrb2200.txt",
+   "source": "https://www.lirmm.fr/~ochem/opn/mwrb2200.txt",
+   "retrieved_utc": "2026-12-28",
+   "sha256": "63b990631e7a4c6046ccb0e26cf12f696df2f74ee15709908f87c1ae3b929438",
+   "availability": "available",
+   "relevance": "published roadblock weights (stale)",
+   "blocks_exact_reconstruction": "partial"
+  },
+  {
+   "name": "540.log",
+   "source": "https://www.lirmm.fr/~ochem/opn/540.log",
+   "retrieved_utc": "2026-12-28",
+   "sha256": "5588dda730c3dd991f7016e2ecaff212fe212d3640fcbbe1e120493dfaf6de67",
+   "availability": "available",
+   "relevance": "proof-tree trace for target 540, not 2300",
+   "blocks_exact_reconstruction": "no"
+  },
+  {
+   "name": "efficiency.txt",
+   "source": "https://www.lirmm.fr/~ochem/opn/efficiency.txt",
+   "retrieved_utc": "2026-12-28",
+   "sha256": "cf596bc5d8c840984c2006496172eabde7e8e6723c1fd88a47f895517d91998f",
+   "availability": "available",
+   "relevance": "Maple end-game script (10^1735 class)",
+   "blocks_exact_reconstruction": "no"
+  },
+  {
+   "name": "bound_on_m.txt",
+   "source": "https://www.lirmm.fr/~ochem/opn/bound_on_m.txt",
+   "retrieved_utc": "2026-12-28",
+   "sha256": "47cc96e40eaf577916fcc11211d9e58ce58b0c01abac27237ac12181c28c48a7",
+   "availability": "available",
+   "relevance": "unpublished m>10^1000 bound input",
+   "blocks_exact_reconstruction": "partial"
+  },
+  {
+   "name": "abundant.txt",
+   "source": "https://www.lirmm.fr/~ochem/opn/abundant.txt",
+   "retrieved_utc": "2026-12-28",
+   "sha256": "7df0219a627ff1cfbed5b82d0a4bda0ae4abc8bbc68c172b845debfaf7e85f35",
+   "availability": "available",
+   "relevance": "abundancy data",
+   "blocks_exact_reconstruction": "partial"
+  },
+  {
+   "name": "E_q_k.c",
+   "source": "https://www.lirmm.fr/~ochem/opn/E_q_k.c",
+   "retrieved_utc": "2026-12-28",
+   "sha256": "0213670acf920c9db725f76ce4f458ead2543ded092ab14d8b80fde5ea7eb898",
+   "availability": "available",
+   "relevance": "helper C source",
+   "blocks_exact_reconstruction": "partial"
+  },
+  {
+   "name": "opn24.py",
+   "source": "https://www.lirmm.fr/~ochem/opn/opn24.py",
+   "retrieved_utc": "2026-12-28",
+   "sha256": "ccd5029b49c7ce14cf1cd35cc91dc600d0670bb494d65ea403b57404a2bfb618",
+   "availability": "available",
+   "relevance": "24-state TM halting iff OPN exists; not proof tree",
+   "blocks_exact_reconstruction": "no"
+  },
+  {
+   "name": "OddPerfect24.lean",
+   "source": "https://www.lirmm.fr/~ochem/opn/OddPerfect24.lean",
+   "retrieved_utc": "2026-12-28",
+   "sha256": "c37bc5f90436a93d9b32bf775f5d2a0efbf02eaea134f3fea262cebdef955f45",
+   "availability": "available",
+   "relevance": "Lean TM equivalence, not proof tree",
+   "blocks_exact_reconstruction": "no"
+  },
+  {
+   "name": "l.pf",
+   "source": "https://www.lirmm.fr/~ochem/opn/l.pf",
+   "retrieved_utc": "2026-12-28",
+   "sha256": null,
+   "availability": "missing (404, not archived)",
+   "relevance": "modern tool input",
+   "blocks_exact_reconstruction": "yes"
+  },
+  {
+   "name": "emin",
+   "source": "https://www.lirmm.fr/~ochem/opn/emin",
+   "retrieved_utc": "2026-12-28",
+   "sha256": null,
+   "availability": "missing (404, not archived)",
+   "relevance": "modern tool input",
+   "blocks_exact_reconstruction": "yes"
+  },
+  {
+   "name": "modern proof-tree implementation",
+   "source": "no public source found",
+   "retrieved_utc": "2026-12-28",
+   "sha256": null,
+   "availability": "missing",
+   "relevance": "exact modern methodology",
+   "blocks_exact_reconstruction": "yes"
+  },
+  {
+   "name": "complete 10^2300 computation log",
+   "source": "no public source found",
+   "retrieved_utc": "2026-12-28",
+   "sha256": null,
+   "availability": "missing",
+   "relevance": "target proof tree",
+   "blocks_exact_reconstruction": "yes"
+  },
+  {
+   "name": "parent-branch information",
+   "source": "not in t2300/540.log schema",
+   "retrieved_utc": "2026-12-28",
+   "sha256": null,
+   "availability": "missing",
+   "relevance": "branch tree reconstruction",
+   "blocks_exact_reconstruction": "yes"
+  },
+  {
+   "name": "current roadblock closure records",
+   "source": "not published (weights stale)",
+   "retrieved_utc": "2026-12-28",
+   "sha256": null,
+   "availability": "missing",
+   "relevance": "roadblock circumvention",
+   "blocks_exact_reconstruction": "yes"
+  },
+  {
+   "name": "rb1000.txt",
+   "source": "https://www.lirmm.fr/~ochem/opn/rb1000.txt",
+   "retrieved_utc": "2026-12-28",
+   "sha256": null,
+   "availability": "missing (404)",
+   "relevance": "older roadblock list",
+   "blocks_exact_reconstruction": "no"
+  },
+  {
+   "name": "modern t1200/t1600/t2300 documentation",
+   "source": "Ochem page one paragraph",
+   "retrieved_utc": "2026-12-28",
+   "sha256": null,
+   "availability": "partial",
+   "relevance": "dataset relationship",
+   "blocks_exact_reconstruction": "partial"
+  },
+  {
+   "name": "Rao pfn source",
+   "source": "https://www.arthy.org/opn/",
+   "retrieved_utc": "2026-12-28",
+   "sha256": "4edf0b5916fab8a7406f6aace6e3bc488bac6b972652234c97c8a52c111cf65a",
+   "availability": "available (historical)",
+   "relevance": "10^1500 baseline only",
+   "blocks_exact_reconstruction": "no"
+  },
+  {
+   "name": "PARI/GP ECPP certificate checker in Mathlib",
+   "source": "Mathlib has Lucas, no ECPP",
+   "retrieved_utc": "2026-12-28",
+   "sha256": null,
+   "availability": "missing",
+   "relevance": "full Lean p/F48/C79 certification",
+   "blocks_exact_reconstruction": "partial"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "generated_utc": "2026-12-28",
+ "files": 368,
+ "total_bytes": 9139094,
+ "by_top_level": {
+  "README.md": 3838,
+  "CITATION.cff": 501,
+  "CONTRIBUTING.md": 440,
+  "SECURITY.md": 252,
+  "LICENSE_STATUS.md": 1277,
+  ".gitignore": 246,
+  "docs": 6267282,
+  "formalization": 48720,
+  "certificates": 78660,
+  "experiments": 2551477,
+  "proof-tree": 172826,
+  "datasets": 4526,
+  "archive": 8683,
+  "factorization": 366
+ },
+ "excluded": [
+  "raw Ochem datasets",
+  "Rao/co-ecm/CADO sources and builds",
+  ".lake/build",
+  "M3_BRANCH_INVENTORY.json (third-party p,q,c)",
+  "environment credentials/IPs"
+ ],
+ "public_release": "research-archive-2026-12-28"
+}
