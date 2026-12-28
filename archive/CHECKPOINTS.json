@@ -50,7 +50,7 @@
    "original_expected_sha": "8ef42a7afe814a65dffb27eb7413b0fac10f9b09",
    "original_tag": "m3.1-certificate-architecture",
    "original_tag_actual_sha": "8ef42a7afe814a65dffb27eb7413b0fac10f9b09",
-   "public_snapshot_sha": "40bde569acc62653ebcb6fb167e90df7e7163ac0",
+   "public_snapshot_sha": "refs/tags/m3.1-certificate-architecture",
    "public_tag": "m3.1-certificate-architecture",
    "note": ""
   }

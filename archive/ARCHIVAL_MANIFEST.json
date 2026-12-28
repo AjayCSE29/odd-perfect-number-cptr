@@ -1,7 +1,7 @@
 {
  "generated_utc": "2026-12-28",
- "files": 368,
- "total_bytes": 9139094,
+ "files": 375,
+ "total_bytes": 9148963,
  "by_top_level": {
   "README.md": 3838,
   "CITATION.cff": 501,
@@ -9,21 +9,27 @@
   "SECURITY.md": 252,
   "LICENSE_STATUS.md": 1277,
   ".gitignore": 246,
-  "docs": 6267282,
+  "PUBLICATION_AUDIT.md": 2215,
+  "PUBLIC_SECURITY_AUDIT.md": 1148,
+  "PUBLIC_LICENSE_AUDIT.md": 1274,
+  "PUBLIC_REPRODUCIBILITY_REPORT.md": 1083,
+  "PUBLIC_ARCHIVE_MANIFEST.json": 420,
+  "PUBLIC_MILESTONE_MAPPING.json": 2774,
+  "docs": 6267585,
   "formalization": 48720,
   "certificates": 78660,
   "experiments": 2551477,
   "proof-tree": 172826,
   "datasets": 4526,
-  "archive": 8683,
+  "archive": 9335,
   "factorization": 366
  },
  "excluded": [
   "raw Ochem datasets",
-  "Rao/co-ecm/CADO sources and builds",
+  "Rao/co-ecm/CADO sources/builds",
   ".lake/build",
   "M3_BRANCH_INVENTORY.json (third-party p,q,c)",
-  "environment credentials/IPs"
+  "credentials/IPs"
  ],
  "public_release": "research-archive-2026-12-28"
 }

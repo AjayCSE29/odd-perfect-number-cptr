@@ -1,0 +1,12 @@
+{
+  "release": "research-archive-2026-12-28",
+  "contents": [
+    "milestone reports and docs",
+    "Lean 4 source (no build cache)",
+    "F1/M1/M2/M3.1 certificates",
+    "benchmark records",
+    "dataset provenance, URLs and hashes (no raw third-party data)"
+  ],
+  "asset": "research-archive-2026-12-28.tar.zst",
+  "note": "Asset digest and size are recorded in PUBLIC_RELEASE_MANIFEST.json and the release notes."
+}
