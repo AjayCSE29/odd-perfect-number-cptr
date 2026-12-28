@@ -15,7 +15,7 @@ import json
 m=json.load(open('certificates/m2/f1_complete_factorization.json'))
 P,F,C,c,p=int(m['r55']),int(m['F48']),int(m['C79']),int(m['c']),int(m['p'])
 assert P*F*C==c
-assert c % (p*p+p+1)==0
+assert (p*p+p+1) % c == 0
 assert c%P==0 and c%(P*P)!=0
 assert c%F==0 and c%(F*F)!=0
 assert c%C==0 and c%(C*C)!=0
@@ -43,6 +43,11 @@ PY
 ```
 
 The PARI certificates were regenerated and checked in a **fresh** GP process.
+
+> **Public erratum (2026-12-28):** the original checkpoint text wrote the cyclotomic
+> divisibility test as `c % (p*p+p+1)==0`; the correct orientation is
+> `(p*p+p+1) % c == 0`. The mathematical statement `c ∣ p²+p+1` in the reports is correct;
+> only this reproduction snippet was mis-oriented.
 
 ## 4. Reproduce Lean
 
