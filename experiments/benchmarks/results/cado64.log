@@ -1,0 +1,303 @@
+[32;1mInfo[0m:root: Using default parameter file ~/Ajay-construction/factorization/cado-nfs/parameters/factor/params.c65
+[32;1mInfo[0m:root: No database exists yet
+[32;1mInfo[0m:Database: Database URI is db:sqlite3:///tmp/cado64/c65.db
+[32;1mInfo[0m:Database: Opened connection to database /tmp/cado64/c65.db
+[32;1mInfo[0m:root: Setting tasks.threads=28 based on --server-threads 28
+[32;1mInfo[0m:root: Setting tasks.sqrt.threads=1 in order to avoid RAM issues. You might want to set tasks.sqrt.threads=<something else> according to what your computer can do.
+[32;1mInfo[0m:root: tasks.threads = 28 [via tasks.threads]
+[32;1mInfo[0m:root: tasks.polyselect.threads = 2 [via tasks.polyselect.threads]
+[32;1mInfo[0m:root: tasks.sieve.las.threads = 2 [via tasks.sieve.las.threads]
+[32;1mInfo[0m:root: tasks.sieve.siqs.threads = 2 [via tasks.sieve.siqs.threads]
+[32;1mInfo[0m:root: tasks.linalg.bwc.threads = 28 [via tasks.threads]
+[32;1mInfo[0m:root: tasks.sqrt.threads = 1 [via tasks.sqrt.threads]
+[32;1mInfo[0m:root: slaves.scriptpath is ~/Ajay-construction/factorization/cado-nfs/build/<research-vm-host>
+[32;1mInfo[0m:root: Command line parameters: factorization/cado-nfs/build/<research-vm-host>/cado-nfs.py 9153358925823382189990637035575264776693646333685436713294121591 -t 28 --workdir /tmp/cado64
+[32;1mInfo[0m:root: If this computation gets interrupted, it can be resumed with factorization/cado-nfs/build/<research-vm-host>/cado-nfs.py /tmp/cado64/c65.parameters_snapshot.0
+[32;1mInfo[0m:Server Launcher: Adding <research-vm-host> to whitelist to allow clients on localhost to connect
+[33;1mWarning[0m:API server: The flask package that is used here is affected by a bug
+[33;1mWarning[0m:API server: in the werkzeug package: See:
+[33;1mWarning[0m:API server:  - https://github.com/pallets/werkzeug/issues/3065
+[33;1mWarning[0m:API server:  - https://gitlab.inria.fr/cado-nfs/cado-nfs/-/issues/30119
+[33;1mWarning[0m:API server: It is expected that a future version of werkzeug (more
+[33;1mWarning[0m:API server: recent than 3.1.3) fixes this.
+[32;1mInfo[0m:API server: server whitelist is ['127.0.0.1/32', '127.0.1.1/32']
+[32;1mInfo[0m:API server: Running from werkzeug (1 thread(s))
+[32;1mInfo[0m:Lattice Sieving: param rels_wanted is 0
+[32;1mInfo[0m:Complete Factorization / Discrete logarithm / Class group: Factoring 9153358925823382189990637035575264776693646333685436713294121591
+[32;1mInfo[0m:API server: Running on https://localhost:41961 (Press CTRL+C to quit))
+[32;1mInfo[0m:API server: You can start additional cado-nfs-client.py scripts with parameters: --server=https://localhost:41961 --certsha1=6732c0d5efb43f34ab8fa7a57a37bcab3d485357
+[32;1mInfo[0m:API server: If you want to start additional clients, remember to add their hosts to server.whitelist
+[32;1mInfo[0m:Client Launcher: Starting client id localhost on host localhost
+[32;1mInfo[0m:Client Launcher: Starting client id localhost+2 on host localhost
+[32;1mInfo[0m:Client Launcher: Starting client id localhost+3 on host localhost
+[32;1mInfo[0m:Client Launcher: Starting client id localhost+4 on host localhost
+[32;1mInfo[0m:Client Launcher: Starting client id localhost+5 on host localhost
+[32;1mInfo[0m:Client Launcher: Starting client id localhost+6 on host localhost
+[32;1mInfo[0m:Client Launcher: Starting client id localhost+7 on host localhost
+[32;1mInfo[0m:Client Launcher: Starting client id localhost+8 on host localhost
+[32;1mInfo[0m:Client Launcher: Starting client id localhost+9 on host localhost
+[32;1mInfo[0m:Client Launcher: Starting client id localhost+10 on host localhost
+[32;1mInfo[0m:Client Launcher: Starting client id localhost+11 on host localhost
+[32;1mInfo[0m:Client Launcher: Starting client id localhost+12 on host localhost
+[32;1mInfo[0m:Client Launcher: Starting client id localhost+13 on host localhost
+[32;1mInfo[0m:Client Launcher: Starting client id localhost+14 on host localhost
+[32;1mInfo[0m:Client Launcher: Running clients: localhost (Host localhost, PID 30802), localhost+2 (Host localhost, PID 30804), localhost+3 (Host localhost, PID 30806), localhost+4 (Host localhost, PID 30808), localhost+5 (Host localhost, PID 30810), localhost+6 (Host localhost, PID 30812), localhost+7 (Host localhost, PID 30814), localhost+8 (Host localhost, PID 30816), localhost+9 (Host localhost, PID 30818), localhost+10 (Host localhost, PID 30820), localhost+11 (Host localhost, PID 30822), localhost+12 (Host localhost, PID 30824), localhost+13 (Host localhost, PID 30828), localhost+14 (Host localhost, PID 30830)
+[32;1mInfo[0m:Polynomial Selection (size optimized): Starting
+[32;1mInfo[0m:Polynomial Selection (size optimized): 0 polynomials in queue from previous run
+[32;1mInfo[0m:Polynomial Selection (size optimized): Adding workunit c65_polyselect1_0-11000 to database
+[32;1mInfo[0m:Polynomial Selection (size optimized): Adding workunit c65_polyselect1_11000-22000 to database
+[32;1mInfo[0m:API server: Sending workunit c65_polyselect1_0-11000 to client localhost+9
+[32;1mInfo[0m:API server: got request for file polyselect, which resolves to factorization/cado-nfs/build/<research-vm-host>/polyselect/polyselect
+[32;1mInfo[0m:API server: Sending workunit c65_polyselect1_11000-22000 to client localhost+10
+[32;1mInfo[0m:Polynomial Selection (size optimized): Parsed 75 polynomials, added 25 to priority queue (has 15)
+[32;1mInfo[0m:Polynomial Selection (size optimized): Worst polynomial in queue now has exp_E 19.410000
+[32;1mInfo[0m:Polynomial Selection (size optimized): Marking workunit c65_polyselect1_0-11000 as ok (50.0% => ETA Unknown)
+[32;1mInfo[0m:Polynomial Selection (size optimized): Parsed 64 polynomials, added 1 to priority queue (has 15)
+[32;1mInfo[0m:Polynomial Selection (size optimized): Worst polynomial in queue now has exp_E 19.360000
+[32;1mInfo[0m:Polynomial Selection (size optimized): Marking workunit c65_polyselect1_11000-22000 as ok (100.0% => ETA Sun Dec 27 15:50:55 2026)
+[32;1mInfo[0m:Polynomial Selection (size optimized): Finished
+[32;1mInfo[0m:Complete Factorization / Discrete logarithm / Class group: Polynomial Selection (size optimized)
+[32;1mInfo[0m:Polynomial Selection (size optimized): Aggregate statistics:
+[32;1mInfo[0m:Polynomial Selection (size optimized): potential collisions: 252.82
+[32;1mInfo[0m:Polynomial Selection (size optimized): raw lognorm (nr/min/av/max/std): 211/21.500/23.866/25.990/0.657
+[32;1mInfo[0m:Polynomial Selection (size optimized): optimized lognorm (nr/min/av/max/std): 139/20.610/23.185/25.230/0.929
+[32;1mInfo[0m:Polynomial Selection (size optimized): Total time: 0.73
+[32;1mInfo[0m:Polynomial Selection (root optimized): Starting
+[32;1mInfo[0m:Polynomial Selection (root optimized): No polynomial was previously found
+[32;1mInfo[0m:Polynomial Selection (root optimized): Adding workunit c65_polyselect2_0-1 to database
+[32;1mInfo[0m:Polynomial Selection (root optimized): Adding workunit c65_polyselect2_6-7 to database
+[32;1mInfo[0m:Polynomial Selection (root optimized): Adding workunit c65_polyselect2_12-13 to database
+[32;1mInfo[0m:API server: Sending workunit c65_polyselect2_0-1 to client localhost
+[32;1mInfo[0m:API server: got request for file polyselect_ropt, which resolves to factorization/cado-nfs/build/<research-vm-host>/polyselect/polyselect_ropt
+[32;1mInfo[0m:API server: got request for file c65.polyselect2.raw_0, which resolves to /tmp/cado64/c65.polyselect2.raw_0
+[32;1mInfo[0m:API server: Sending workunit c65_polyselect2_6-7 to client localhost+2
+[32;1mInfo[0m:API server: got request for file c65.polyselect2.raw_6, which resolves to /tmp/cado64/c65.polyselect2.raw_6
+[32;1mInfo[0m:API server: Sending workunit c65_polyselect2_12-13 to client localhost+3
+[32;1mInfo[0m:API server: got request for file c65.polyselect2.raw_12, which resolves to /tmp/cado64/c65.polyselect2.raw_12
+[32;1mInfo[0m:Polynomial Selection (root optimized): New best polynomial from file /tmp/cado64/c65.upload/c65.polyselect2.opt_0: Murphy E = 7.490e-06
+[32;1mInfo[0m:Polynomial Selection (root optimized): New best polynomial from file /tmp/cado64/c65.upload/c65.polyselect2.opt_0: Murphy E = 9.169e-06
+[32;1mInfo[0m:Polynomial Selection (root optimized): Best polynomial from file /tmp/cado64/c65.upload/c65.polyselect2.opt_0 with E=6.647e-06 is no better than current best with E=9.169e-06
+[32;1mInfo[0m:Polynomial Selection (root optimized): Best polynomial from file /tmp/cado64/c65.upload/c65.polyselect2.opt_0 with E=7.129e-06 is no better than current best with E=9.169e-06
+[32;1mInfo[0m:Polynomial Selection (root optimized): Best polynomial from file /tmp/cado64/c65.upload/c65.polyselect2.opt_0 with E=7.002e-06 is no better than current best with E=9.169e-06
+[32;1mInfo[0m:Polynomial Selection (root optimized): Best polynomial from file /tmp/cado64/c65.upload/c65.polyselect2.opt_0 with E=8.031e-06 is no better than current best with E=9.169e-06
+[32;1mInfo[0m:Polynomial Selection (root optimized): Marking workunit c65_polyselect2_0-1 as ok (20.0% => ETA Unknown)
+[32;1mInfo[0m:Polynomial Selection (root optimized): Best polynomial from file /tmp/cado64/c65.upload/c65.polyselect2.opt_6 with E=7.021e-06 is no better than current best with E=9.169e-06
+[32;1mInfo[0m:Polynomial Selection (root optimized): New best polynomial from file /tmp/cado64/c65.upload/c65.polyselect2.opt_6: Murphy E = 1.159e-05
+[32;1mInfo[0m:Polynomial Selection (root optimized): Best polynomial from file /tmp/cado64/c65.upload/c65.polyselect2.opt_6 with E=5.624e-06 is no better than current best with E=1.159e-05
+[32;1mInfo[0m:Polynomial Selection (root optimized): Best polynomial from file /tmp/cado64/c65.upload/c65.polyselect2.opt_6 with E=8.045e-06 is no better than current best with E=1.159e-05
+[32;1mInfo[0m:Polynomial Selection (root optimized): Best polynomial from file /tmp/cado64/c65.upload/c65.polyselect2.opt_6 with E=8.308e-06 is no better than current best with E=1.159e-05
+[32;1mInfo[0m:Polynomial Selection (root optimized): Best polynomial from file /tmp/cado64/c65.upload/c65.polyselect2.opt_6 with E=7.994e-06 is no better than current best with E=1.159e-05
+[32;1mInfo[0m:Polynomial Selection (root optimized): Marking workunit c65_polyselect2_6-7 as ok (60.0% => ETA Sun Dec 27 15:51:00 2026)
+[32;1mInfo[0m:Polynomial Selection (root optimized): Best polynomial from file /tmp/cado64/c65.upload/c65.polyselect2.opt_12 with E=7.628e-06 is no better than current best with E=1.159e-05
+[32;1mInfo[0m:Polynomial Selection (root optimized): Best polynomial from file /tmp/cado64/c65.upload/c65.polyselect2.opt_12 with E=5.527e-06 is no better than current best with E=1.159e-05
+[32;1mInfo[0m:Polynomial Selection (root optimized): Best polynomial from file /tmp/cado64/c65.upload/c65.polyselect2.opt_12 with E=4.658e-06 is no better than current best with E=1.159e-05
+[32;1mInfo[0m:Polynomial Selection (root optimized): Marking workunit c65_polyselect2_12-13 as ok (100.0% => ETA Sun Dec 27 15:50:57 2026)
+[32;1mInfo[0m:Polynomial Selection (root optimized): Kept 1 polynomials with MurphyE from 1.159e-05 to 1.159e-05
+[32;1mInfo[0m:Polynomial Selection (root optimized): Polynomial /tmp/cado64/c65.poly.0 had MurphyE 1.159e-05, refined to 1.176e-05
+[32;1mInfo[0m:Polynomial Selection (root optimized): Best polynomial is /tmp/cado64/c65.poly.0
+[32;1mInfo[0m:Polynomial Selection (root optimized): Finished, best polynomial has Murphy_E = 1.159e-05
+[32;1mInfo[0m:Polynomial Selection (root optimized): Best polynomial is:
+n: 9153358925823382189990637035575264776693646333685436713294121591
+skew: 6687.955
+c0: -13069736992775745
+c1: 164981360146554
+c2: -1109955881
+c3: -1475396
+c4: 180
+Y0: -2882190597002884
+Y1: 105277016347
+# MurphyE (Bf=1.049e+06,Bg=5.243e+05,area=7.545e+10) = 1.159e-05
+# f(x) = 180*x^4-1475396*x^3-1109955881*x^2+164981360146554*x-13069736992775745
+# g(x) = 105277016347*x-2882190597002884
+
+[32;1mInfo[0m:Polynomial Selection (root optimized): Best overall polynomial was 0-th in list after size optimization
+[32;1mInfo[0m:Complete Factorization / Discrete logarithm / Class group: Polynomial Selection (root optimized)
+[32;1mInfo[0m:Polynomial Selection (root optimized): Aggregate statistics:
+[32;1mInfo[0m:Polynomial Selection (root optimized): Total time: 2.94
+[32;1mInfo[0m:Polynomial Selection (root optimized): Rootsieve time: 2.87
+[32;1mInfo[0m:Generate Factor Base: Starting
+[32;1mInfo[0m:Generate Factor Base: Finished
+[32;1mInfo[0m:Complete Factorization / Discrete logarithm / Class group: Generate Factor Base
+[32;1mInfo[0m:Generate Factor Base: Total cpu/real time for makefb: 0.05/0.0145807
+[32;1mInfo[0m:Generate Free Relations: Starting
+[32;1mInfo[0m:Generate Free Relations: Found 1824 free relations
+[32;1mInfo[0m:Generate Free Relations: Finished
+[32;1mInfo[0m:Complete Factorization / Discrete logarithm / Class group: Generate Free Relations
+[32;1mInfo[0m:Generate Free Relations: Total cpu/real time for freerel: 12.72/0.522532
+[32;1mInfo[0m:Lattice Sieving: Starting
+[32;1mInfo[0m:Lattice Sieving: We want 93513 relation(s)
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_35979-36000 to database
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_36000-37000 to database
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_37000-38000 to database
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_38000-39000 to database
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_39000-40000 to database
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_40000-41000 to database
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_41000-42000 to database
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_42000-43000 to database
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_43000-44000 to database
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_44000-45000 to database
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_35979-36000 to client localhost+3
+[32;1mInfo[0m:API server: got request for file las, which resolves to factorization/cado-nfs/build/<research-vm-host>/sieve/las
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_36000-37000 to client localhost
+[32;1mInfo[0m:API server: got request for file c65.roots1.gz, which resolves to /tmp/cado64/c65.roots1.gz
+[32;1mInfo[0m:API server: got request for file c65.roots1.gz, which resolves to /tmp/cado64/c65.roots1.gz
+[32;1mInfo[0m:API server: got request for file c65.poly, which resolves to /tmp/cado64/c65.poly
+[32;1mInfo[0m:API server: got request for file c65.poly, which resolves to /tmp/cado64/c65.poly
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_37000-38000 to client localhost+2
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_38000-39000 to client localhost+3
+[32;1mInfo[0m:Lattice Sieving: Found 424 relations in '/tmp/cado64/c65.upload/c65.35979-36000.gz', total is now 424/93513
+[32;1mInfo[0m:Lattice Sieving: Marking workunit c65_sieving_35979-36000 as ok (0.5% => ETA Unknown)
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_45000-46000 to database
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_46000-47000 to database
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_47000-48000 to database
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_48000-49000 to database
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_39000-40000 to client localhost+4
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_40000-41000 to client localhost+5
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_41000-42000 to client localhost+6
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_42000-43000 to client localhost+7
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_43000-44000 to client localhost+8
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_44000-45000 to client localhost+11
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_45000-46000 to client localhost+12
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_46000-47000 to client localhost+13
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_47000-48000 to client localhost+14
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_48000-49000 to client localhost+3
+[32;1mInfo[0m:Lattice Sieving: Found 14336 relations in '/tmp/cado64/c65.upload/c65.36000-37000.gz', total is now 14760/93513
+[32;1mInfo[0m:Lattice Sieving: Marking workunit c65_sieving_36000-37000 as ok (15.8% => ETA Sun Dec 27 15:51:31 2026)
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_49000-50000 to database
+[32;1mInfo[0m:Lattice Sieving: Found 11523 relations in '/tmp/cado64/c65.upload/c65.37000-38000.gz', total is now 26283/93513
+[32;1mInfo[0m:Lattice Sieving: Marking workunit c65_sieving_37000-38000 as ok (28.1% => ETA Sun Dec 27 15:51:17 2026)
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_50000-51000 to database
+[32;1mInfo[0m:Lattice Sieving: Found 11170 relations in '/tmp/cado64/c65.upload/c65.38000-39000.gz', total is now 37453/93513
+[32;1mInfo[0m:Lattice Sieving: Marking workunit c65_sieving_38000-39000 as ok (40.1% => ETA Sun Dec 27 15:51:11 2026)
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_51000-52000 to database
+[32;1mInfo[0m:Lattice Sieving: Found 12318 relations in '/tmp/cado64/c65.upload/c65.39000-40000.gz', total is now 49771/93513
+[32;1mInfo[0m:Lattice Sieving: Marking workunit c65_sieving_39000-40000 as ok (53.2% => ETA Sun Dec 27 15:51:08 2026)
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_52000-53000 to database
+[32;1mInfo[0m:Lattice Sieving: Found 9777 relations in '/tmp/cado64/c65.upload/c65.40000-41000.gz', total is now 59548/93513
+[32;1mInfo[0m:Lattice Sieving: Marking workunit c65_sieving_40000-41000 as ok (63.7% => ETA Sun Dec 27 15:51:06 2026)
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_53000-54000 to database
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_49000-50000 to client localhost+4
+[32;1mInfo[0m:Lattice Sieving: Found 13294 relations in '/tmp/cado64/c65.upload/c65.41000-42000.gz', total is now 72842/93513
+[32;1mInfo[0m:Lattice Sieving: Marking workunit c65_sieving_41000-42000 as ok (77.9% => ETA Sun Dec 27 15:51:05 2026)
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_54000-55000 to database
+[32;1mInfo[0m:Lattice Sieving: Found 10001 relations in '/tmp/cado64/c65.upload/c65.43000-44000.gz', total is now 82843/93513
+[32;1mInfo[0m:Lattice Sieving: Marking workunit c65_sieving_43000-44000 as ok (88.6% => ETA Sun Dec 27 15:51:04 2026)
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_55000-56000 to database
+[32;1mInfo[0m:Lattice Sieving: Found 14927 relations in '/tmp/cado64/c65.upload/c65.42000-43000.gz', total is now 97770/93513
+[32;1mInfo[0m:Lattice Sieving: Marking workunit c65_sieving_42000-43000 as ok (104.6% => ETA Sun Dec 27 15:51:03 2026)
+[32;1mInfo[0m:Lattice Sieving: Adding workunit c65_sieving_56000-57000 to database
+[32;1mInfo[0m:Lattice Sieving: Reached target of 93513 relations, now have 97770
+[32;1mInfo[0m:Complete Factorization / Discrete logarithm / Class group: Lattice Sieving
+[32;1mInfo[0m:Lattice Sieving: Aggregate statistics:
+[32;1mInfo[0m:Lattice Sieving: Total number of relations: 97770
+[32;1mInfo[0m:Lattice Sieving: Average J: 994.222 for 766 special-q, max bucket fill -bkmult 1.0,1s:1.084000
+[32;1mInfo[0m:Lattice Sieving: Total time: 15.46s
+[32;1mInfo[0m:Filtering - Duplicate Removal, splitting pass: Starting
+[32;1mInfo[0m:Filtering - Duplicate Removal, splitting pass: Splitting 9 new files
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_50000-51000 to client localhost+3
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_51000-52000 to client localhost+7
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_52000-53000 to client localhost+8
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_53000-54000 to client localhost+14
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_54000-55000 to client localhost+12
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_55000-56000 to client localhost+13
+[32;1mInfo[0m:Filtering - Duplicate Removal, splitting pass: Relations per slice: 0: 48773, 1: 48997
+[32;1mInfo[0m:Complete Factorization / Discrete logarithm / Class group: Filtering - Duplicate Removal, splitting pass
+[32;1mInfo[0m:Filtering - Duplicate Removal, splitting pass: Total cpu/real time for dup1: 0.26/0.113684
+[32;1mInfo[0m:Filtering - Duplicate Removal, splitting pass: Aggregate statistics:
+[32;1mInfo[0m:Filtering - Duplicate Removal, splitting pass: CPU time for dup1: 0.1s
+[32;1mInfo[0m:Filtering - Duplicate Removal, removal pass: Starting
+[32;1mInfo[0m:API server: Sending workunit c65_sieving_56000-57000 to client localhost+6
+[32;1mInfo[0m:Filtering - Duplicate Removal, removal pass: 46829 unique relations remain on slice 0
+[32;1mInfo[0m:Filtering - Duplicate Removal, removal pass: 47108 unique relations remain on slice 1
+[32;1mInfo[0m:Filtering - Duplicate Removal, removal pass: Of 97770 newly added relations 93937 were unique (ratio 0.960796)
+[32;1mInfo[0m:Filtering - Duplicate Removal, removal pass: 93937 unique relations remain in total
+[32;1mInfo[0m:Complete Factorization / Discrete logarithm / Class group: Filtering - Duplicate Removal, removal pass
+[32;1mInfo[0m:Filtering - Duplicate Removal, removal pass: Total cpu/real time for dup2: 1.15/0.539237
+[32;1mInfo[0m:Filtering - Duplicate Removal, removal pass: Aggregate statistics:
+[32;1mInfo[0m:Filtering - Duplicate Removal, removal pass: CPU time for dup2: 0.4s
+[32;1mInfo[0m:Filtering - Singleton removal: Starting
+[32;1mInfo[0m:Filtering - Singleton removal: Reading 93937 unique and 1824 free relations, total 95761
+[32;1mInfo[0m:Filtering - Singleton removal: After purge, 32633 relations with 32473 primes remain with weight 984270 and excess 160
+[32;1mInfo[0m:Filtering - Singleton removal: Have enough relations
+[32;1mInfo[0m:API server: Got notification to stop serving Workunits
+[32;1mInfo[0m:Lattice Sieving: Cancelling remaining workunits
+[32;1mInfo[0m:Client Launcher: Stopped client localhost (Host localhost, PID 30802)
+[32;1mInfo[0m:Client Launcher: Stopped client localhost+2 (Host localhost, PID 30804)
+[32;1mInfo[0m:Client Launcher: Stopped client localhost+3 (Host localhost, PID 30806)
+[32;1mInfo[0m:Client Launcher: Stopped client localhost+4 (Host localhost, PID 30808)
+[32;1mInfo[0m:Client Launcher: Stopped client localhost+5 (Host localhost, PID 30810)
+[32;1mInfo[0m:Client Launcher: Stopped client localhost+6 (Host localhost, PID 30812)
+[32;1mInfo[0m:Client Launcher: Stopped client localhost+7 (Host localhost, PID 30814)
+[32;1mInfo[0m:Client Launcher: Stopped client localhost+8 (Host localhost, PID 30816)
+[32;1mInfo[0m:Client Launcher: Stopped client localhost+9 (Host localhost, PID 30818)
+[32;1mInfo[0m:Client Launcher: Stopped client localhost+10 (Host localhost, PID 30820)
+[32;1mInfo[0m:Client Launcher: Stopped client localhost+11 (Host localhost, PID 30822)
+[32;1mInfo[0m:Client Launcher: Stopped client localhost+12 (Host localhost, PID 30824)
+[32;1mInfo[0m:Client Launcher: Stopped client localhost+13 (Host localhost, PID 30828)
+[32;1mInfo[0m:Client Launcher: Stopped client localhost+14 (Host localhost, PID 30830)
+[32;1mInfo[0m:Complete Factorization / Discrete logarithm / Class group: Filtering - Singleton removal
+[32;1mInfo[0m:Filtering - Singleton removal: Total cpu/real time for purge: 0.83/0.417964
+[32;1mInfo[0m:Filtering - Merging: Starting
+[32;1mInfo[0m:Filtering - Merging: Merged matrix has 7588 rows and total weight 1291475 (170.2 entries per row on average)
+[32;1mInfo[0m:Complete Factorization / Discrete logarithm / Class group: Filtering - Merging
+[32;1mInfo[0m:Filtering - Merging: Total cpu/real time for merge: 504.23/19.1825
+[32;1mInfo[0m:Filtering - Merging: Total cpu/real time for replay: 0.16/0.154734
+[32;1mInfo[0m:Linear Algebra: Starting
+[32;1mInfo[0m:Linear Algebra: krylov: N=64 ; ETA (N=256): Sun Dec 27 15:51:25 2026 [0.001 s/iter]
+[32;1mInfo[0m:Linear Algebra: krylov: N=128 ; ETA (N=256): Sun Dec 27 15:51:25 2026 [0.001 s/iter]
+[32;1mInfo[0m:Linear Algebra: krylov: N=192 ; ETA (N=256): Sun Dec 27 15:51:25 2026 [0.001 s/iter]
+[32;1mInfo[0m:Linear Algebra: krylov: N=256 ; ETA (N=256): Sun Dec 27 15:51:25 2026 [0.001 s/iter]
+[32;1mInfo[0m:Linear Algebra: lingen ETA: not available yet
+[32;1mInfo[0m:Linear Algebra: lingen ETA: Sun Dec 27 15:51:26 2026
+[32;1mInfo[0m:Linear Algebra: mksol: N=64 ; ETA (N=128): Sun Dec 27 15:51:26 2026 [0.001 s/iter]
+[32;1mInfo[0m:Linear Algebra: mksol: N=117 ; ETA (N=128): Sun Dec 27 15:51:26 2026 [0.001 s/iter]
+[32;1mInfo[0m:Complete Factorization / Discrete logarithm / Class group: Linear Algebra
+[32;1mInfo[0m:Linear Algebra: Total cpu/real time for bwc: 1.64/1.95
+[32;1mInfo[0m:Linear Algebra: Aggregate statistics:
+[32;1mInfo[0m:Linear Algebra: Krylov: CPU time 2.86, WCT time 0.79, iteration CPU time 0, COMM 0.0, cpu-wait 0.0, comm-wait 0.0 (256 iterations)
+[32;1mInfo[0m:Linear Algebra: Lingen CPU time 0.12, WCT time 0.12
+[32;1mInfo[0m:Linear Algebra: Mksol: CPU time 2.62,  WCT time 0.71, iteration CPU time 0, COMM 0.0, cpu-wait 0.0, comm-wait 0.0 (128 iterations)
+[32;1mInfo[0m:Quadratic Characters: Starting
+[32;1mInfo[0m:Complete Factorization / Discrete logarithm / Class group: Quadratic Characters
+[32;1mInfo[0m:Quadratic Characters: Total cpu/real time for characters: 0.32/0.183822
+[32;1mInfo[0m:Square Root: Starting
+[32;1mInfo[0m:Square Root: Creating file of (a,b) values
+[32;1mInfo[0m:Square Root: finished
+[32;1mInfo[0m:Square Root: Factors: 62447217748799817490851146745481 146577529885217375878897635117311
+[32;1mInfo[0m:Complete Factorization / Discrete logarithm / Class group: Square Root
+[32;1mInfo[0m:Square Root: Total cpu/real time for sqrt: 400.97/15.4833
+[32;1mInfo[0m:API server: Got notification to stop serving Workunits
+[32;1mInfo[0m:Lattice Sieving: Aggregate statistics:
+[32;1mInfo[0m:Lattice Sieving: Total number of relations: 97770
+[32;1mInfo[0m:Lattice Sieving: Average J: 994.222 for 766 special-q, max bucket fill -bkmult 1.0,1s:1.084000
+[32;1mInfo[0m:Lattice Sieving: Total time: 15.46s
+[32;1mInfo[0m:Polynomial Selection (size optimized): Aggregate statistics:
+[32;1mInfo[0m:Polynomial Selection (size optimized): potential collisions: 252.82
+[32;1mInfo[0m:Polynomial Selection (size optimized): raw lognorm (nr/min/av/max/std): 211/21.500/23.866/25.990/0.657
+[32;1mInfo[0m:Polynomial Selection (size optimized): optimized lognorm (nr/min/av/max/std): 139/20.610/23.185/25.230/0.929
+[32;1mInfo[0m:Polynomial Selection (size optimized): Total time: 0.73
+[32;1mInfo[0m:Linear Algebra: Total cpu/real time for bwc: 1.64/1.95
+[32;1mInfo[0m:Linear Algebra: Aggregate statistics:
+[32;1mInfo[0m:Linear Algebra: Krylov: CPU time 2.86, WCT time 0.79, iteration CPU time 0, COMM 0.0, cpu-wait 0.0, comm-wait 0.0 (256 iterations)
+[32;1mInfo[0m:Linear Algebra: Lingen CPU time 0.12, WCT time 0.12
+[32;1mInfo[0m:Linear Algebra: Mksol: CPU time 2.62,  WCT time 0.71, iteration CPU time 0, COMM 0.0, cpu-wait 0.0, comm-wait 0.0 (128 iterations)
+[32;1mInfo[0m:Filtering - Merging: Total cpu/real time for merge: 504.23/19.1825
+[32;1mInfo[0m:Filtering - Merging: Total cpu/real time for replay: 0.16/0.154734
+[32;1mInfo[0m:Generate Free Relations: Total cpu/real time for freerel: 12.72/0.522532
+[32;1mInfo[0m:Filtering - Singleton removal: Total cpu/real time for purge: 0.83/0.417964
+[32;1mInfo[0m:Quadratic Characters: Total cpu/real time for characters: 0.32/0.183822
+[32;1mInfo[0m:Square Root: Total cpu/real time for sqrt: 400.97/15.4833
+[32;1mInfo[0m:Polynomial Selection (root optimized): Aggregate statistics:
+[32;1mInfo[0m:Polynomial Selection (root optimized): Total time: 2.94
+[32;1mInfo[0m:Polynomial Selection (root optimized): Rootsieve time: 2.87
+[32;1mInfo[0m:Filtering - Duplicate Removal, splitting pass: Total cpu/real time for dup1: 0.26/0.113684
+[32;1mInfo[0m:Filtering - Duplicate Removal, splitting pass: Aggregate statistics:
+[32;1mInfo[0m:Filtering - Duplicate Removal, splitting pass: CPU time for dup1: 0.1s
+[32;1mInfo[0m:Filtering - Duplicate Removal, removal pass: Total cpu/real time for dup2: 1.15/0.539237
+[32;1mInfo[0m:Filtering - Duplicate Removal, removal pass: Aggregate statistics:
+[32;1mInfo[0m:Filtering - Duplicate Removal, removal pass: CPU time for dup2: 0.4s
+[32;1mInfo[0m:Generate Factor Base: Total cpu/real time for makefb: 0.05/0.0145807
+[32;1mInfo[0m:API server: Shutting down server
+[32;1mInfo[0m:Complete Factorization / Discrete logarithm / Class group: Total cpu/elapsed time for entire Complete Factorization 961.41/51.4156
+62447217748799817490851146745481 146577529885217375878897635117311
+CADO_RUN_EXIT=0

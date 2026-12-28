@@ -1,0 +1,16 @@
+.lake/
+*.olean
+*.ilean
+*.o
+*.so
+*.a
+__pycache__/
+factorization/ecm/
+factorization/cado-nfs/
+factorization/ecmongpu/
+m3/rao/
+m3/ochem/
+datasets/raw/
+datasets/m1/refresh_2026-12-27/*.txt
+datasets/m1/refresh_2026-12-27/*.gz
+M3_BRANCH_INVENTORY.json

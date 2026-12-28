@@ -1,0 +1,4 @@
+k=40 B1=3000 B2=300000 effort=500 attempted=6 found=6 wall_s= curves=47 cpu_curves_per_s=
+k=50 B1=11000 B2=1100000 effort=500 attempted=6 found=6 wall_s= curves=97 cpu_curves_per_s=
+k=60 B1=50000 B2=5000000 effort=300 attempted=6 found=6 wall_s= curves=48 cpu_curves_per_s=
+k=70 B1=250000 B2=25000000 effort=120 attempted=4 found=4 wall_s= curves=117 cpu_curves_per_s=

@@ -1,0 +1,286 @@
+{
+ "40": {
+  "b1": 3000,
+  "b2": 300000,
+  "effort": 2000,
+  "n": 12,
+  "found": 12,
+  "verified_known": 12,
+  "batch_wall_s": 0.099,
+  "per_number": [
+   {
+    "i": 0,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.01
+   },
+   {
+    "i": 1,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.052
+   },
+   {
+    "i": 2,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.053
+   },
+   {
+    "i": 3,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.012
+   },
+   {
+    "i": 4,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.011
+   },
+   {
+    "i": 5,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.014
+   },
+   {
+    "i": 6,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.012
+   },
+   {
+    "i": 7,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.021
+   },
+   {
+    "i": 8,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.01
+   },
+   {
+    "i": 9,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.033
+   },
+   {
+    "i": 10,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.015
+   },
+   {
+    "i": 11,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.086
+   }
+  ]
+ },
+ "50": {
+  "b1": 11000,
+  "b2": 1100000,
+  "effort": 2000,
+  "n": 12,
+  "found": 12,
+  "verified_known": 12,
+  "batch_wall_s": 0.248,
+  "per_number": [
+   {
+    "i": 0,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.113
+   },
+   {
+    "i": 1,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.127
+   },
+   {
+    "i": 2,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.068
+   },
+   {
+    "i": 3,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.013
+   },
+   {
+    "i": 4,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.084
+   },
+   {
+    "i": 5,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.144
+   },
+   {
+    "i": 6,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.099
+   },
+   {
+    "i": 7,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.022
+   },
+   {
+    "i": 8,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.239
+   },
+   {
+    "i": 9,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.055
+   },
+   {
+    "i": 10,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.225
+   },
+   {
+    "i": 11,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.041
+   }
+  ]
+ },
+ "60": {
+  "b1": 50000,
+  "b2": 5000000,
+  "effort": 2000,
+  "n": 12,
+  "found": 12,
+  "verified_known": 12,
+  "batch_wall_s": 0.53,
+  "per_number": [
+   {
+    "i": 0,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.294
+   },
+   {
+    "i": 1,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.314
+   },
+   {
+    "i": 2,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.528
+   },
+   {
+    "i": 3,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.102
+   },
+   {
+    "i": 4,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.291
+   },
+   {
+    "i": 5,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.174
+   },
+   {
+    "i": 6,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.334
+   },
+   {
+    "i": 7,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.347
+   },
+   {
+    "i": 8,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.03
+   },
+   {
+    "i": 9,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.393
+   },
+   {
+    "i": 10,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.198
+   },
+   {
+    "i": 11,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.326
+   }
+  ]
+ },
+ "70": {
+  "b1": 250000,
+  "b2": 25000000,
+  "effort": 1000,
+  "n": 4,
+  "found": 4,
+  "verified_known": 4,
+  "batch_wall_s": 2.651,
+  "per_number": [
+   {
+    "i": 0,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.481
+   },
+   {
+    "i": 1,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.263
+   },
+   {
+    "i": 2,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 0.861
+   },
+   {
+    "i": 3,
+    "found": true,
+    "known_factor_found": true,
+    "wall_s": 2.648
+   }
+  ]
+ }
+}

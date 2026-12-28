@@ -1,0 +1,204 @@
+{
+ "40": {
+  "b1": 3000,
+  "b2": 300000,
+  "effort": 500,
+  "attempted": 6,
+  "found": 6,
+  "wall_s": 0.076,
+  "curves": 1014,
+  "cpu_curves_per_s": 13342.11,
+  "per_number": [
+   {
+    "bits": 160,
+    "found": true,
+    "curves": 5,
+    "wall_s": 0.021,
+    "rc": 14
+   },
+   {
+    "bits": 160,
+    "found": true,
+    "curves": 500,
+    "wall_s": 0.007,
+    "rc": 14
+   },
+   {
+    "bits": 160,
+    "found": true,
+    "curves": 500,
+    "wall_s": 0.007,
+    "rc": 14
+   },
+   {
+    "bits": 160,
+    "found": true,
+    "curves": 2,
+    "wall_s": 0.01,
+    "rc": 14
+   },
+   {
+    "bits": 159,
+    "found": true,
+    "curves": 3,
+    "wall_s": 0.014,
+    "rc": 14
+   },
+   {
+    "bits": 159,
+    "found": true,
+    "curves": 4,
+    "wall_s": 0.017,
+    "rc": 14
+   }
+  ]
+ },
+ "50": {
+  "b1": 11000,
+  "b2": 1100000,
+  "effort": 500,
+  "attempted": 6,
+  "found": 6,
+  "wall_s": 0.334,
+  "curves": 1039,
+  "cpu_curves_per_s": 3110.78,
+  "per_number": [
+   {
+    "bits": 159,
+    "found": true,
+    "curves": 8,
+    "wall_s": 0.065,
+    "rc": 14
+   },
+   {
+    "bits": 160,
+    "found": true,
+    "curves": 15,
+    "wall_s": 0.118,
+    "rc": 14
+   },
+   {
+    "bits": 159,
+    "found": true,
+    "curves": 11,
+    "wall_s": 0.087,
+    "rc": 14
+   },
+   {
+    "bits": 160,
+    "found": true,
+    "curves": 5,
+    "wall_s": 0.042,
+    "rc": 14
+   },
+   {
+    "bits": 159,
+    "found": true,
+    "curves": 500,
+    "wall_s": 0.011,
+    "rc": 14
+   },
+   {
+    "bits": 160,
+    "found": true,
+    "curves": 500,
+    "wall_s": 0.011,
+    "rc": 14
+   }
+  ]
+ },
+ "60": {
+  "b1": 50000,
+  "b2": 5000000,
+  "effort": 300,
+  "attempted": 6,
+  "found": 6,
+  "wall_s": 2.763,
+  "curves": 116,
+  "cpu_curves_per_s": 41.98,
+  "per_number": [
+   {
+    "bits": 159,
+    "found": true,
+    "curves": 56,
+    "wall_s": 1.338,
+    "rc": 14
+   },
+   {
+    "bits": 159,
+    "found": true,
+    "curves": 21,
+    "wall_s": 0.494,
+    "rc": 14
+   },
+   {
+    "bits": 159,
+    "found": true,
+    "curves": 17,
+    "wall_s": 0.405,
+    "rc": 14
+   },
+   {
+    "bits": 159,
+    "found": true,
+    "curves": 14,
+    "wall_s": 0.338,
+    "rc": 14
+   },
+   {
+    "bits": 160,
+    "found": true,
+    "curves": 4,
+    "wall_s": 0.089,
+    "rc": 14
+   },
+   {
+    "bits": 159,
+    "found": true,
+    "curves": 4,
+    "wall_s": 0.099,
+    "rc": 14
+   }
+  ]
+ },
+ "70": {
+  "b1": 250000,
+  "b2": 25000000,
+  "effort": 120,
+  "attempted": 4,
+  "found": 4,
+  "wall_s": 7.949,
+  "curves": 82,
+  "cpu_curves_per_s": 10.32,
+  "per_number": [
+   {
+    "bits": 159,
+    "found": true,
+    "curves": 30,
+    "wall_s": 2.862,
+    "rc": 14
+   },
+   {
+    "bits": 159,
+    "found": true,
+    "curves": 29,
+    "wall_s": 2.851,
+    "rc": 14
+   },
+   {
+    "bits": 159,
+    "found": true,
+    "curves": 5,
+    "wall_s": 0.49,
+    "rc": 14
+   },
+   {
+    "bits": 160,
+    "found": true,
+    "curves": 18,
+    "wall_s": 1.746,
+    "rc": 14
+   }
+  ]
+ }
+}

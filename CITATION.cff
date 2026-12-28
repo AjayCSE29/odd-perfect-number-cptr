@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: Cyclotomic Proof-Tree Reduction for Odd Perfect Numbers
+message: "If you use this archive, cite it and the original external sources."
+type: software
+authors:
+  - name: "Ajay Construction Research"
+version: 0.3.1
+date-released: 2026-12-28
+license: NOASSERTION
+abstract: "Computational investigation of the Odd Perfect Number Problem using cyclotomic factorisation, proof-tree reduction, integer factorisation and Lean 4 formal verification. The 10^2300 bound is NOT proved."

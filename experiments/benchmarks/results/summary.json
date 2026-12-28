@@ -1,0 +1,18 @@
+{
+  "throughput_curves_per_second": {
+    "co_ecm_bw192": 36141, "co_ecm_bw256": 26343, "co_ecm_bw384": 13274,
+    "gmp_ecm_1core": 119.4, "gmp_ecm_omp28": 119.2,
+    "workload": "4 hard 190-bit semiprimes, B1=11000 B2=1100000, 32768 curves"
+  },
+  "resource_sustained_gpu": {"sm_util_mean_pct": 41.0, "sm_util_peak_pct": 100,
+    "vram_peak_mib": 2606, "power_mean_w": 41.2, "power_peak_w": 64,
+    "host_rss_kb": 158556, "host_cpu_pct": 33},
+  "discovery_gpu_batch": {"40": {"wall_s":0.73,"found":12}, "50": {"wall_s":1.14,"found":12},
+    "60": {"wall_s":3.56,"found":12}, "70": {"wall_s":10.38,"found":12}},
+  "discovery_cpu_parallel_batch": {"40": {"wall_s":0.10,"found":12}, "50": {"wall_s":0.25,"found":12},
+    "60": {"wall_s":0.53,"found":12}, "70": {"wall_s":2.65,"found":4}},
+  "pollard_rho": {"40bit_s":0.09,"50bit_s":2.79,"60bit_s":48.33},
+  "pm1_pp1": {"pm1_s":0.01,"pp1_s":0.00},
+  "cado_nfs_64digit": {"wall_s":52.28,"cpu_s":928.6,"rss_kb":43596},
+  "tests": {"gmp_ecm_make_check":"4/4 pass","co_ecm_ctest":"38/38 pass"}
+}

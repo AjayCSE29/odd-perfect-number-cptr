@@ -1,0 +1,14 @@
+{
+ "captured_utc": "2026-12-27T15:54:16.072478Z",
+ "gmp_ecm_commit": "8ea5e214fdf2f0ddf9415141b8dc039ed6f5874e",
+ "gmp_ecm_version": "7.0.6 (configure.ac ECM_VERSION_AC)",
+ "cado_nfs_commit": "692ecb7e62f0f3bdab88ee44cc60b8ded0ea1a1b",
+ "co_ecm_commit": "b81f7ff5385c640f729453842286943503d6a18a",
+ "cuda": "13.0.48",
+ "driver": "580.196.07",
+ "gpu": "NVIDIA L4 23034 MiB",
+ "arch": "sm_89",
+ "lean": "4.37.1",
+ "mathlib_commit": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+ "mathlib_tag": "v4.37.1"
+}
