@@ -1,0 +1,170 @@
+{
+ "cpu_50": {
+  "k": 50,
+  "b1": 11000,
+  "effort": 2000,
+  "n": 12,
+  "found": 12,
+  "curves": 158,
+  "wall_s": 0.398,
+  "per_number": [
+   {
+    "found": true,
+    "curves": 19,
+    "wall_s": 0.148
+   },
+   {
+    "found": true,
+    "curves": 3,
+    "wall_s": 0.028
+   },
+   {
+    "found": true,
+    "curves": 8,
+    "wall_s": 0.065
+   },
+   {
+    "found": true,
+    "curves": 3,
+    "wall_s": 0.026
+   },
+   {
+    "found": true,
+    "curves": 20,
+    "wall_s": 0.156
+   },
+   {
+    "found": true,
+    "curves": 13,
+    "wall_s": 0.105
+   },
+   {
+    "found": true,
+    "curves": 5,
+    "wall_s": 0.044
+   },
+   {
+    "found": true,
+    "curves": 2,
+    "wall_s": 0.021
+   },
+   {
+    "found": true,
+    "curves": 5,
+    "wall_s": 0.044
+   },
+   {
+    "found": true,
+    "curves": 19,
+    "wall_s": 0.146
+   },
+   {
+    "found": true,
+    "curves": 50,
+    "wall_s": 0.388
+   },
+   {
+    "found": true,
+    "curves": 11,
+    "wall_s": 0.089
+   }
+  ]
+ },
+ "gpu_50": {
+  "k": 50,
+  "b1": 11000,
+  "effort": 2000,
+  "n": 12,
+  "found": 24,
+  "nominal_curves": 24000,
+  "wall_s": 1.199,
+  "log_progress": [
+   "24000",
+   "810"
+  ]
+ },
+ "cpu_60": {
+  "k": 60,
+  "b1": 50000,
+  "effort": 2000,
+  "n": 12,
+  "found": 12,
+  "curves": 207,
+  "wall_s": 0.946,
+  "per_number": [
+   {
+    "found": true,
+    "curves": 39,
+    "wall_s": 0.945
+   },
+   {
+    "found": true,
+    "curves": 2,
+    "wall_s": 0.053
+   },
+   {
+    "found": true,
+    "curves": 33,
+    "wall_s": 0.79
+   },
+   {
+    "found": true,
+    "curves": 3,
+    "wall_s": 0.077
+   },
+   {
+    "found": true,
+    "curves": 16,
+    "wall_s": 0.387
+   },
+   {
+    "found": true,
+    "curves": 5,
+    "wall_s": 0.124
+   },
+   {
+    "found": true,
+    "curves": 8,
+    "wall_s": 0.195
+   },
+   {
+    "found": true,
+    "curves": 33,
+    "wall_s": 0.805
+   },
+   {
+    "found": true,
+    "curves": 23,
+    "wall_s": 0.548
+   },
+   {
+    "found": true,
+    "curves": 5,
+    "wall_s": 0.124
+   },
+   {
+    "found": true,
+    "curves": 12,
+    "wall_s": 0.295
+   },
+   {
+    "found": true,
+    "curves": 28,
+    "wall_s": 0.669
+   }
+  ]
+ },
+ "gpu_60": {
+  "k": 60,
+  "b1": 50000,
+  "effort": 2000,
+  "n": 12,
+  "found": 24,
+  "nominal_curves": 24000,
+  "wall_s": 3.558,
+  "log_progress": [
+   "24000",
+   "2706"
+  ]
+ }
+}

@@ -1,3 +1,5 @@
+import AjayOpn.Branch
+import AjayOpn.Euler
 import AjayOpn.OPN
 open AjayOpn
 #print axioms sigma_one_apply'
@@ -12,3 +14,17 @@ open AjayOpn
 #print axioms eulerForm_special_prime_odd
 #print axioms odd_prod_of_odd
 #print axioms odd_perfect_not_square
+#print axioms two_mul_mod_four_of_odd
+#print axioms cast_zmod4_eq_two_of_factorization_two_eq_one
+#print axioms sigma_prime_pow_cast_zmod4
+#print axioms sum_neg_one_zmod4_even_length
+#print axioms prime_exp_mod_four_of_factorization_two_eq_one
+#print axioms prime_dvd_prod
+#print axioms exists_eq_one_of_sum_eq_one
+#print axioms eq_one_unique_of_sum_eq_one
+#print axioms odd_perfect_euler_form
+#print axioms perfect_sigma_dvd_two_mul
+#print axioms odd_prime_dvd_of_perfect
+#print axioms geom_sum_dvd_pow_sub_one
+#print axioms dvd_pow_sub_one_of_dvd_geom
+#print axioms pow_modEq_one_of_dvd_geom

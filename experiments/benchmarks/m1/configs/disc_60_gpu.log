@@ -1,0 +1,110 @@
+2026-12-27 17:09:56.227350 [INFO]	Writing to logfile ~/Ajay-construction/benchmarks/m1/configs/disc_60_gpu.log
+2026-12-27 17:09:56.227393 [INFO]	[Config]
+2026-12-27 17:09:56.227396 [INFO]		input: ~/Ajay-construction/benchmarks/m1/data/disc_60_gpu.txt
+2026-12-27 17:09:56.227407 [INFO]		output: ~/Ajay-construction/benchmarks/m1/configs/disc_60_gpu.out
+2026-12-27 17:09:56.227410 [INFO]	[Server]
+2026-12-27 17:09:56.227412 [INFO]		port: -1
+2026-12-27 17:09:56.227415 [INFO]	  [ECM]
+2026-12-27 17:09:56.227417 [INFO]		effort_max: 2000
+2026-12-27 17:09:56.227420 [INFO]		[Stage 1]
+2026-12-27 17:09:56.227423 [INFO]		b1: 50000 (powersmoothness)
+2026-12-27 17:09:56.227425 [INFO]		Checking all points for factors
+2026-12-27 17:09:56.227428 [INFO]		[Stage 2]
+2026-12-27 17:09:56.227431 [INFO]		enabled
+2026-12-27 17:09:56.227433 [INFO]		b2: 5000000
+2026-12-27 17:09:56.227436 [INFO]		window size: 2310
+2026-12-27 17:09:56.227438 [INFO]		Checking all points for factors
+2026-12-27 17:09:56.227441 [INFO]	  [CUDA]
+2026-12-27 17:09:56.227444 [INFO]		n_cuda_streams: 1
+2026-12-27 17:09:56.227446 [INFO]		curve_gen: GKL2016_j4
+2026-12-27 17:09:56.227449 [INFO]		cuda_threads_per_block: 128
+2026-12-27 17:09:56.227451 [INFO]		cuda_blocks: 256
+2026-12-27 17:09:56.227460 [INFO]	CUDA Device 0
+2026-12-27 17:09:56.227462 [INFO]		Name:	NVIDIA L4
+2026-12-27 17:09:56.227465 [INFO]		Global Memory:	23659151360 bytes
+2026-12-27 17:09:56.227468 [INFO]		Constant Memory:	65536 bytes
+2026-12-27 17:09:56.227470 [INFO]		Shared Mem per Block:	49152 bytes
+2026-12-27 17:09:56.227473 [INFO]		32bit Registers per Block:	65536
+2026-12-27 17:09:56.227476 [INFO]		Max Threads per Block:	1024
+2026-12-27 17:09:56.227479 [INFO]		Warpsize:	32 threads
+2026-12-27 17:09:56.227481 [INFO]		Multiprocessors:	58
+2026-12-27 17:09:56.227689 [INFO]	== Using device 0 ==
+2026-12-27 17:09:56.227692 [INFO]	CUDA Configuration
+2026-12-27 17:09:56.227695 [INFO]		Concurrent Streams: 1
+2026-12-27 17:09:56.227697 [INFO]		Curves per Batch:   32768
+2026-12-27 17:09:56.227700 [INFO]		Threads per Block:  128
+2026-12-27 17:09:56.227702 [INFO]		Blocks per Stream:  256
+2026-12-27 17:09:56.227705 [INFO]	ECM Configuration
+2026-12-27 17:09:56.227707 [INFO]		B1 (powersmooth):     50000
+2026-12-27 17:09:56.227710 [INFO]		B2:              5000000
+2026-12-27 17:09:56.227712 [INFO]		Max Effort:      2000
+2026-12-27 17:09:56.227715 [INFO]		Curve generator: GKL2016_j4
+2026-12-27 17:09:56.227789 [INFO]	CUDA using 128 threads per block.
+2026-12-27 17:09:56.227792 [INFO]	CUDA using 256 blocks.
+2026-12-27 17:09:56.227952 [WARN]	input thread start
+2026-12-27 17:09:56.240957 [INFO]	Initial Task Queue: 12 tasks
+2026-12-27 17:09:56.280366 [INFO]	Stage 1 Initialization of device #0
+2026-12-27 17:09:56.840075 [INFO]	[Device 0] Stage 2 Initialization...
+2026-12-27 17:09:56.848323 [INFO]	[Device 0] Stage 2 Giantstep buffer: 22419734528B free memory, using 3145728B (2145 points) per thread)
+2026-12-27 17:09:56.848913 [INFO]	Stage 2 init done
+2026-12-27 17:09:57.026572 [INFO]	[Thread 0] 24000 tasks in batch for Stage 1
+2026-12-27 17:09:58.330961 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 24000 curves in 1304ms (18400 c/s)
+2026-12-27 17:09:59.553016 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 24000 curves in 1222ms (19640 c/s)
+2026-12-27 17:09:59.553041 [INFO]	Task Queue: 0 tasks
+2026-12-27 17:09:59.553229 [INFO]	[Total] Stage 1&2 Performance: 24000 curves in 2704ms (8875 c/s)
+2026-12-27 17:09:59.553255 [INFO]	Final Task Queue: 0 tasks
+2026-12-27 17:10:08.627995 [INFO]	Writing to logfile ~/Ajay-construction/benchmarks/m1/configs/disc_60_gpu.log
+2026-12-27 17:10:08.628018 [INFO]	[Config]
+2026-12-27 17:10:08.628021 [INFO]		input: ~/Ajay-construction/benchmarks/m1/data/disc_60_gpu.txt
+2026-12-27 17:10:08.628024 [INFO]		output: ~/Ajay-construction/benchmarks/m1/configs/disc_60_gpu.out
+2026-12-27 17:10:08.628027 [INFO]	[Server]
+2026-12-27 17:10:08.628029 [INFO]		port: -1
+2026-12-27 17:10:08.628032 [INFO]	  [ECM]
+2026-12-27 17:10:08.628035 [INFO]		effort_max: 2000
+2026-12-27 17:10:08.628037 [INFO]		[Stage 1]
+2026-12-27 17:10:08.628040 [INFO]		b1: 50000 (powersmoothness)
+2026-12-27 17:10:08.628043 [INFO]		Checking all points for factors
+2026-12-27 17:10:08.628046 [INFO]		[Stage 2]
+2026-12-27 17:10:08.628048 [INFO]		enabled
+2026-12-27 17:10:08.628051 [INFO]		b2: 5000000
+2026-12-27 17:10:08.628054 [INFO]		window size: 2310
+2026-12-27 17:10:08.628056 [INFO]		Checking all points for factors
+2026-12-27 17:10:08.628059 [INFO]	  [CUDA]
+2026-12-27 17:10:08.628062 [INFO]		n_cuda_streams: 1
+2026-12-27 17:10:08.628064 [INFO]		curve_gen: GKL2016_j4
+2026-12-27 17:10:08.628067 [INFO]		cuda_threads_per_block: 128
+2026-12-27 17:10:08.628069 [INFO]		cuda_blocks: 256
+2026-12-27 17:10:08.628078 [INFO]	CUDA Device 0
+2026-12-27 17:10:08.628081 [INFO]		Name:	NVIDIA L4
+2026-12-27 17:10:08.628083 [INFO]		Global Memory:	23659151360 bytes
+2026-12-27 17:10:08.628086 [INFO]		Constant Memory:	65536 bytes
+2026-12-27 17:10:08.628089 [INFO]		Shared Mem per Block:	49152 bytes
+2026-12-27 17:10:08.628092 [INFO]		32bit Registers per Block:	65536
+2026-12-27 17:10:08.628095 [INFO]		Max Threads per Block:	1024
+2026-12-27 17:10:08.628097 [INFO]		Warpsize:	32 threads
+2026-12-27 17:10:08.628100 [INFO]		Multiprocessors:	58
+2026-12-27 17:10:08.628315 [INFO]	== Using device 0 ==
+2026-12-27 17:10:08.628318 [INFO]	CUDA Configuration
+2026-12-27 17:10:08.628321 [INFO]		Concurrent Streams: 1
+2026-12-27 17:10:08.628324 [INFO]		Curves per Batch:   32768
+2026-12-27 17:10:08.628326 [INFO]		Threads per Block:  128
+2026-12-27 17:10:08.628329 [INFO]		Blocks per Stream:  256
+2026-12-27 17:10:08.628331 [INFO]	ECM Configuration
+2026-12-27 17:10:08.628334 [INFO]		B1 (powersmooth):     50000
+2026-12-27 17:10:08.628337 [INFO]		B2:              5000000
+2026-12-27 17:10:08.628340 [INFO]		Max Effort:      2000
+2026-12-27 17:10:08.628342 [INFO]		Curve generator: GKL2016_j4
+2026-12-27 17:10:08.628429 [INFO]	CUDA using 128 threads per block.
+2026-12-27 17:10:08.628433 [INFO]	CUDA using 256 blocks.
+2026-12-27 17:10:08.628498 [WARN]	input thread start
+2026-12-27 17:10:08.641361 [INFO]	Initial Task Queue: 12 tasks
+2026-12-27 17:10:08.680612 [INFO]	Stage 1 Initialization of device #0
+2026-12-27 17:10:09.240707 [INFO]	[Device 0] Stage 2 Initialization...
+2026-12-27 17:10:09.249898 [INFO]	[Device 0] Stage 2 Giantstep buffer: 22419734528B free memory, using 3145728B (2145 points) per thread)
+2026-12-27 17:10:09.250457 [INFO]	Stage 2 init done
+2026-12-27 17:10:09.428647 [INFO]	[Thread 0] 24000 tasks in batch for Stage 1
+2026-12-27 17:10:10.735415 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 24000 curves in 1307ms (18366 c/s)
+2026-12-27 17:10:11.956315 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 24000 curves in 1221ms (19658 c/s)
+2026-12-27 17:10:11.956339 [INFO]	Task Queue: 0 tasks
+2026-12-27 17:10:11.956540 [INFO]	[Total] Stage 1&2 Performance: 24000 curves in 2706ms (8869 c/s)
+2026-12-27 17:10:11.956566 [INFO]	Final Task Queue: 0 tasks

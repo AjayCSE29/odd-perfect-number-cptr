@@ -1,0 +1,119 @@
+2026-12-27 17:09:26.021054 [INFO]	Writing to logfile ~/Ajay-construction/benchmarks/m1/configs/gpu_e20000.log
+2026-12-27 17:09:26.021083 [INFO]	[Config]
+2026-12-27 17:09:26.021086 [INFO]		input: ~/Ajay-construction/benchmarks/m1/data/hard28_coecm.txt
+2026-12-27 17:09:26.021088 [INFO]		output: ~/Ajay-construction/benchmarks/m1/configs/gpu_e20000.out
+2026-12-27 17:09:26.021091 [INFO]	[Server]
+2026-12-27 17:09:26.021093 [INFO]		port: -1
+2026-12-27 17:09:26.021096 [INFO]	  [ECM]
+2026-12-27 17:09:26.021099 [INFO]		effort_max: 20000
+2026-12-27 17:09:26.021101 [INFO]		[Stage 1]
+2026-12-27 17:09:26.021104 [INFO]		b1: 11000 (powersmoothness)
+2026-12-27 17:09:26.021107 [INFO]		Checking all points for factors
+2026-12-27 17:09:26.021109 [INFO]		[Stage 2]
+2026-12-27 17:09:26.021112 [INFO]		enabled
+2026-12-27 17:09:26.021115 [INFO]		b2: 1100000
+2026-12-27 17:09:26.021117 [INFO]		window size: 2310
+2026-12-27 17:09:26.021120 [INFO]		Checking all points for factors
+2026-12-27 17:09:26.021122 [INFO]	  [CUDA]
+2026-12-27 17:09:26.021125 [INFO]		n_cuda_streams: 1
+2026-12-27 17:09:26.021128 [INFO]		curve_gen: GKL2016_j4
+2026-12-27 17:09:26.021130 [INFO]		cuda_threads_per_block: 128
+2026-12-27 17:09:26.021133 [INFO]		cuda_blocks: 256
+2026-12-27 17:09:26.021141 [INFO]	CUDA Device 0
+2026-12-27 17:09:26.021144 [INFO]		Name:	NVIDIA L4
+2026-12-27 17:09:26.021147 [INFO]		Global Memory:	23659151360 bytes
+2026-12-27 17:09:26.021150 [INFO]		Constant Memory:	65536 bytes
+2026-12-27 17:09:26.021152 [INFO]		Shared Mem per Block:	49152 bytes
+2026-12-27 17:09:26.021155 [INFO]		32bit Registers per Block:	65536
+2026-12-27 17:09:26.021158 [INFO]		Max Threads per Block:	1024
+2026-12-27 17:09:26.021160 [INFO]		Warpsize:	32 threads
+2026-12-27 17:09:26.021163 [INFO]		Multiprocessors:	58
+2026-12-27 17:09:26.021373 [INFO]	== Using device 0 ==
+2026-12-27 17:09:26.021375 [INFO]	CUDA Configuration
+2026-12-27 17:09:26.021378 [INFO]		Concurrent Streams: 1
+2026-12-27 17:09:26.021381 [INFO]		Curves per Batch:   32768
+2026-12-27 17:09:26.021383 [INFO]		Threads per Block:  128
+2026-12-27 17:09:26.021386 [INFO]		Blocks per Stream:  256
+2026-12-27 17:09:26.021388 [INFO]	ECM Configuration
+2026-12-27 17:09:26.021391 [INFO]		B1 (powersmooth):     11000
+2026-12-27 17:09:26.021403 [INFO]		B2:              1100000
+2026-12-27 17:09:26.021406 [INFO]		Max Effort:      20000
+2026-12-27 17:09:26.021408 [INFO]		Curve generator: GKL2016_j4
+2026-12-27 17:09:26.021477 [INFO]	CUDA using 128 threads per block.
+2026-12-27 17:09:26.021480 [INFO]	CUDA using 256 blocks.
+2026-12-27 17:09:26.021551 [WARN]	input thread start
+2026-12-27 17:09:26.034385 [INFO]	Initial Task Queue: 28 tasks
+2026-12-27 17:09:26.036615 [INFO]	Stage 1 Initialization of device #0
+2026-12-27 17:09:26.127929 [INFO]	[Device 0] Stage 2 Initialization...
+2026-12-27 17:09:26.137100 [INFO]	[Device 0] Stage 2 Giantstep buffer: 22419734528B free memory, using 3145728B (474 points) per thread)
+2026-12-27 17:09:26.137376 [INFO]	Stage 2 init done
+2026-12-27 17:09:26.436027 [INFO]	[Thread 0] 32768 tasks in batch for Stage 1
+2026-12-27 17:09:26.883790 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 32768 curves in 448ms (73187 c/s)
+2026-12-27 17:09:27.366039 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 32768 curves in 482ms (67954 c/s)
+2026-12-27 17:09:27.366063 [INFO]	Task Queue: 28 tasks
+2026-12-27 17:09:27.662136 [INFO]	[Thread 0] 32768 tasks in batch for Stage 1
+2026-12-27 17:09:28.103799 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 32768 curves in 442ms (74200 c/s)
+2026-12-27 17:09:28.586878 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 32768 curves in 483ms (67838 c/s)
+2026-12-27 17:09:28.586896 [INFO]	Task Queue: 26 tasks
+2026-12-27 17:09:28.882392 [INFO]	[Thread 0] 32768 tasks in batch for Stage 1
+2026-12-27 17:09:29.320573 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 32768 curves in 438ms (74790 c/s)
+2026-12-27 17:09:29.804716 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 32768 curves in 484ms (67693 c/s)
+2026-12-27 17:09:29.804734 [INFO]	Task Queue: 24 tasks
+2026-12-27 17:09:30.100715 [INFO]	[Thread 0] 32768 tasks in batch for Stage 1
+2026-12-27 17:09:30.543996 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 32768 curves in 443ms (73937 c/s)
+2026-12-27 17:09:31.025717 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 32768 curves in 482ms (68030 c/s)
+2026-12-27 17:09:31.025735 [INFO]	Task Queue: 22 tasks
+2026-12-27 17:09:31.321627 [INFO]	[Thread 0] 32768 tasks in batch for Stage 1
+2026-12-27 17:09:31.761835 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 32768 curves in 440ms (74445 c/s)
+2026-12-27 17:09:32.246168 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 32768 curves in 484ms (67663 c/s)
+2026-12-27 17:09:32.246187 [INFO]	Task Queue: 20 tasks
+2026-12-27 17:09:32.542266 [INFO]	[Thread 0] 32768 tasks in batch for Stage 1
+2026-12-27 17:09:32.987405 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 32768 curves in 445ms (73621 c/s)
+2026-12-27 17:09:33.479689 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 32768 curves in 492ms (66570 c/s)
+2026-12-27 17:09:33.479707 [INFO]	Task Queue: 19 tasks
+2026-12-27 17:09:33.775873 [INFO]	[Thread 0] 32768 tasks in batch for Stage 1
+2026-12-27 17:09:34.212262 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 32768 curves in 436ms (75097 c/s)
+2026-12-27 17:09:34.694881 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 32768 curves in 483ms (67903 c/s)
+2026-12-27 17:09:34.694901 [INFO]	Task Queue: 18 tasks
+2026-12-27 17:09:34.991031 [INFO]	[Thread 0] 32768 tasks in batch for Stage 1
+2026-12-27 17:09:35.434491 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 32768 curves in 443ms (73899 c/s)
+2026-12-27 17:09:35.916991 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 32768 curves in 482ms (67920 c/s)
+2026-12-27 17:09:35.917009 [INFO]	Task Queue: 16 tasks
+2026-12-27 17:09:36.212952 [INFO]	[Thread 0] 32768 tasks in batch for Stage 1
+2026-12-27 17:09:36.656007 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 32768 curves in 443ms (73967 c/s)
+2026-12-27 17:09:37.145836 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 32768 curves in 490ms (66904 c/s)
+2026-12-27 17:09:37.145856 [INFO]	Task Queue: 14 tasks
+2026-12-27 17:09:37.442759 [INFO]	[Thread 0] 32768 tasks in batch for Stage 1
+2026-12-27 17:09:37.885667 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 32768 curves in 443ms (73991 c/s)
+2026-12-27 17:09:38.368186 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 32768 curves in 482ms (67917 c/s)
+2026-12-27 17:09:38.368204 [INFO]	Task Queue: 12 tasks
+2026-12-27 17:09:38.666378 [INFO]	[Thread 0] 32768 tasks in batch for Stage 1
+2026-12-27 17:09:39.085742 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 32768 curves in 419ms (78145 c/s)
+2026-12-27 17:09:39.568415 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 32768 curves in 483ms (67896 c/s)
+2026-12-27 17:09:39.568433 [INFO]	Task Queue: 10 tasks
+2026-12-27 17:09:39.864946 [INFO]	[Thread 0] 32768 tasks in batch for Stage 1
+2026-12-27 17:09:40.303641 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 32768 curves in 439ms (74701 c/s)
+2026-12-27 17:09:40.786670 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 32768 curves in 483ms (67846 c/s)
+2026-12-27 17:09:40.786687 [INFO]	Task Queue: 9 tasks
+2026-12-27 17:09:41.081383 [INFO]	[Thread 0] 32768 tasks in batch for Stage 1
+2026-12-27 17:09:41.522815 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 32768 curves in 441ms (74238 c/s)
+2026-12-27 17:09:42.014801 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 32768 curves in 492ms (66611 c/s)
+2026-12-27 17:09:42.014821 [INFO]	Task Queue: 8 tasks
+2026-12-27 17:09:42.311147 [INFO]	[Thread 0] 32768 tasks in batch for Stage 1
+2026-12-27 17:09:42.757777 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 32768 curves in 447ms (73374 c/s)
+2026-12-27 17:09:43.241712 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 32768 curves in 484ms (67718 c/s)
+2026-12-27 17:09:43.241740 [INFO]	Task Queue: 6 tasks
+2026-12-27 17:09:43.538368 [INFO]	[Thread 0] 32768 tasks in batch for Stage 1
+2026-12-27 17:09:43.981277 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 32768 curves in 443ms (73992 c/s)
+2026-12-27 17:09:44.467835 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 32768 curves in 487ms (67354 c/s)
+2026-12-27 17:09:44.467900 [INFO]	Task Queue: 4 tasks
+2026-12-27 17:09:44.764774 [INFO]	[Thread 0] 32768 tasks in batch for Stage 1
+2026-12-27 17:09:45.212532 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 32768 curves in 448ms (73190 c/s)
+2026-12-27 17:09:45.698480 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 32768 curves in 486ms (67438 c/s)
+2026-12-27 17:09:45.698498 [INFO]	Task Queue: 2 tasks
+2026-12-27 17:09:45.989374 [INFO]	[Thread 0] 32096 tasks in batch for Stage 1
+2026-12-27 17:09:46.434220 [INFO]	[Device 0] [Thread 0] Stage 1 Performance: 32096 curves in 445ms (72159 c/s)
+2026-12-27 17:09:46.920076 [INFO]	[Device 0] [Thread 0] Stage 2 Performance: 32096 curves in 486ms (66066 c/s)
+2026-12-27 17:09:46.920092 [INFO]	Task Queue: 0 tasks
+2026-12-27 17:09:46.920268 [INFO]	[Total] Stage 1&2 Performance: 556384 curves in 20783ms (26771 c/s)
+2026-12-27 17:09:46.920295 [INFO]	Final Task Queue: 0 tasks
